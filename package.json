@@ -1,0 +1,20 @@
+{
+  "name": "service-usage-dashboard",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node tests/usage.test.js && node tests/api.test.js && node tests/dashboard.test.js",
+    "bundle": "esbuild src/App.jsx --bundle --minify --outfile=public/app.js",
+    "e2e": "node tests/e2e.js",
+    "e2e:edge": "node tests/e2e.js --edge",
+    "setup": "npm ci --ignore-scripts && npm start"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}

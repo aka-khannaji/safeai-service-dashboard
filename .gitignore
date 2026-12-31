@@ -1,0 +1,32 @@
+# Local packages and caches
+node_modules/
+.npm-cache/
+.npm/
+.cache/
+*.log
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test output
+coverage/
+playwright-report/
+test-results/
+blob-report/
+
+# Personal working files and distribution archives
+codex-session-*.md
+PROJECT_NOTES.md
+E2E_CHECKLIST.md
+SafeAI*.zip
+
+# Keep public/app.js and package-lock.json tracked for fresh checkouts.
