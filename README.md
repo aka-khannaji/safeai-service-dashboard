@@ -4,7 +4,7 @@ A morning dashboard for an operations lead reviewing eight services. The React p
 
 ## Run
 
-Install Node.js 24 with npm, extract the ZIP and open a terminal in the folder containing package.json. To run the dashboard immediately, use:
+Install Node.js 24 with npm, clone the repository and open a terminal in the folder containing package.json. To run the dashboard immediately, use:
 
 ```sh
 npm start
